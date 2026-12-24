@@ -53,7 +53,7 @@ I build and ship real products — Android apps, web platforms, and storefronts 
 <div align="center">
 
 ![](https://github-readme-stats.vercel.app/api?username=theblueeyedgem&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=theblueeyedgem&theme=dark&hide_border=false)<br/>
+[![GitHub Streak](https://streak-stats.demolab.com/?user=theblueeyedgem&theme=dark&hide_border=true)](https://git.io/streak-stats)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=theblueeyedgem&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 </div>
