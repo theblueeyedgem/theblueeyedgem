@@ -64,7 +64,7 @@ I build and ship real products — Android apps, web platforms, and storefronts 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-muhammad--uzair--comsats-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-uzair-comsats)
 [![Instagram](https://img.shields.io/badge/Instagram-uzayrkhan__001-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/uzayrkhan_001)
-[![X](https://img.shields.io/badge/X-uzayrkhan__001-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/uzayrkhan_001)
+[![X](https://img.shields.io/badge/X-UzayrKhanDev-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/UzayrKhanDev)
 [![YouTube](https://img.shields.io/badge/YouTube-theblueeyedgem-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@theblueeyedgem)
 [![Facebook](https://img.shields.io/badge/Facebook-uzayrkhan__001-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://facebook.com/uzayrkhan_001)
 
